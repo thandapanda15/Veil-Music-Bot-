@@ -1,0 +1,28 @@
+{
+  "name": "veil",
+  "version": "1.0.0",
+  "description": "A music bot for Discord. Lavalink, slash and prefix commands, Components V2.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "emojis": "node src/kit/emojiSync.js"
+  },
+  "engines": {
+    "node": ">=20.17"
+  },
+  "license": "MIT",
+  "author": "Cosmin",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "discord.js": "^14.26.0",
+    "dotenv": "^16.4.5",
+    "genius-lyrics": "^4.4.7",
+    "pg": "^8.20.0",
+    "poru": "^5.3.0",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^6.0.1"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  }
+}
